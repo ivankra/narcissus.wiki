@@ -3,7 +3,7 @@
 JavaScript engine of Firefox.
 
 * Homepage:     https://spidermonkey.dev/
-* Repository:   https://github.com/mozilla-firefox/firefox.git <span class="shields"><img src="https://img.shields.io/github/stars/mozilla-firefox/firefox?label=&style=flat-square" alt="Stars" title="Stars"><img src="https://img.shields.io/github/last-commit/mozilla-firefox/firefox?label=&style=flat-square" alt="Last commit" title="Last commit"></span>
+* Repository:   https://github.com/mozilla-firefox/firefox.git <span class="shields"><img src="https://img.shields.io/github/stars/mozilla-firefox/firefox?label=&style=flat-square&c=8" alt="Stars" title="Stars"><img src="https://img.shields.io/github/last-commit/mozilla-firefox/firefox?label=&style=flat-square&c=8" alt="Last commit" title="Last commit"></span>
 * LOC:          1028123 (`cloc --not_match_d="(?i)(test|octane)" js/src`)
 * Language:     C++
 * License:      MPL-2.0
@@ -46,10 +46,10 @@ JavaScript engine of Firefox.
 
 ## Runtimes
 
-* [WinterJS](https://github.com/wasmerio/winterjs) <span class="shields"><img src="https://img.shields.io/github/stars/wasmerio/winterjs?label=&style=flat-square" alt="Stars" title="Stars"><img src="https://img.shields.io/github/last-commit/wasmerio/winterjs?label=&style=flat-square" alt="Last commit" title="Last commit"></span> - SpiderMonkey/hyper.rs-based runtime
-* [spiderfire](https://github.com/Redfire75369/spiderfire) <span class="shields"><img src="https://img.shields.io/github/stars/Redfire75369/spiderfire?label=&style=flat-square" alt="Stars" title="Stars"><img src="https://img.shields.io/github/last-commit/Redfire75369/spiderfire?label=&style=flat-square" alt="Last commit" title="Last commit"></span>
-* [Fastly Compute](https://github.com/fastly/js-compute-runtime) <span class="shields"><img src="https://img.shields.io/github/stars/fastly/js-compute-runtime?label=&style=flat-square" alt="Stars" title="Stars"><img src="https://img.shields.io/github/last-commit/fastly/js-compute-runtime?label=&style=flat-square" alt="Last commit" title="Last commit"></span>
-* [gjs](https://gitlab.gnome.org/GNOME/gjs) / [cjs](https://github.com/linuxmint/cjs) <span class="shields"><img src="https://img.shields.io/github/stars/linuxmint/cjs?label=&style=flat-square" alt="Stars" title="Stars"><img src="https://img.shields.io/github/last-commit/linuxmint/cjs?label=&style=flat-square" alt="Last commit" title="Last commit"></span> - GNOME 3 / Cinnamon's runtime
+* [WinterJS](https://github.com/wasmerio/winterjs) <span class="shields"><img src="https://img.shields.io/github/stars/wasmerio/winterjs?label=&style=flat-square&c=8" alt="Stars" title="Stars"><img src="https://img.shields.io/github/last-commit/wasmerio/winterjs?label=&style=flat-square&c=8" alt="Last commit" title="Last commit"></span> - SpiderMonkey/hyper.rs-based runtime
+* [spiderfire](https://github.com/Redfire75369/spiderfire) <span class="shields"><img src="https://img.shields.io/github/stars/Redfire75369/spiderfire?label=&style=flat-square&c=8" alt="Stars" title="Stars"><img src="https://img.shields.io/github/last-commit/Redfire75369/spiderfire?label=&style=flat-square&c=8" alt="Last commit" title="Last commit"></span>
+* [Fastly Compute](https://github.com/fastly/js-compute-runtime) <span class="shields"><img src="https://img.shields.io/github/stars/fastly/js-compute-runtime?label=&style=flat-square&c=8" alt="Stars" title="Stars"><img src="https://img.shields.io/github/last-commit/fastly/js-compute-runtime?label=&style=flat-square&c=8" alt="Last commit" title="Last commit"></span>
+* [gjs](https://gitlab.gnome.org/GNOME/gjs) / [cjs](https://github.com/linuxmint/cjs) <span class="shields"><img src="https://img.shields.io/github/stars/linuxmint/cjs?label=&style=flat-square&c=8" alt="Stars" title="Stars"><img src="https://img.shields.io/github/last-commit/linuxmint/cjs?label=&style=flat-square&c=8" alt="Last commit" title="Last commit"></span> - GNOME 3 / Cinnamon's runtime
 
 ## Conformance
 

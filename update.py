@@ -790,8 +790,8 @@ def get_shields_for_repo(repo_link, filename):
     user = m[2]
     repo = m[3]
 
-    html = f'<img src="https://img.shields.io/{svc}/stars/{user}/{repo}?label=&style=flat-square{extra}" alt="Stars" title="Stars">'
-    html += f'<img src="https://img.shields.io/{svc}/last-commit/{user}/{repo}?label=&style=flat-square{extra}" alt="Last commit" title="Last commit">'
+    html = f'<img src="https://img.shields.io/{svc}/stars/{user}/{repo}?label=&style=flat-square{extra}&c=8" alt="Stars" title="Stars">'
+    html += f'<img src="https://img.shields.io/{svc}/last-commit/{user}/{repo}?label=&style=flat-square{extra}&c=8" alt="Last commit" title="Last commit">'
 
     if filename == 'README.md':
         return '<div class="shields">' + html + '</div>'

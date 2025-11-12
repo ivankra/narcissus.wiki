@@ -3,8 +3,8 @@
 Embeddable JavaScript engine from MuPDF.
 
 * Homepage:    https://mujs.com/
-* Repository:  https://codeberg.org/ccxvii/mujs.git <span class="shields"><img src="https://img.shields.io/gitea/stars/ccxvii/mujs?label=&style=flat-square&gitea_url=https://codeberg.org" alt="Stars" title="Stars"><img src="https://img.shields.io/gitea/last-commit/ccxvii/mujs?label=&style=flat-square&gitea_url=https://codeberg.org" alt="Last commit" title="Last commit"></span>
-* GitHub:      https://github.com/ccxvii/mujs.git <span class="shields"><img src="https://img.shields.io/github/stars/ccxvii/mujs?label=&style=flat-square" alt="Stars" title="Stars"><img src="https://img.shields.io/github/last-commit/ccxvii/mujs?label=&style=flat-square" alt="Last commit" title="Last commit"></span>
+* Repository:  https://codeberg.org/ccxvii/mujs.git <span class="shields"><img src="https://img.shields.io/gitea/stars/ccxvii/mujs?label=&style=flat-square&gitea_url=https://codeberg.org&c=8" alt="Stars" title="Stars"><img src="https://img.shields.io/gitea/last-commit/ccxvii/mujs?label=&style=flat-square&gitea_url=https://codeberg.org&c=8" alt="Last commit" title="Last commit"></span>
+* GitHub:      https://github.com/ccxvii/mujs.git <span class="shields"><img src="https://img.shields.io/github/stars/ccxvii/mujs?label=&style=flat-square&c=8" alt="Stars" title="Stars"><img src="https://img.shields.io/github/last-commit/ccxvii/mujs?label=&style=flat-square&c=8" alt="Last commit" title="Last commit"></span>
 * LOC:         18490 (`cloc *.c *.h`)
 * Language:    C
 * License:     ISC

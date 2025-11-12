@@ -2,7 +2,7 @@
 
 Primitive unfinished interpreter.
 
-* Repository:  https://github.com/yrm006/miniscript.git <span class="shields"><img src="https://img.shields.io/github/stars/yrm006/miniscript?label=&style=flat-square" alt="Stars" title="Stars"><img src="https://img.shields.io/github/last-commit/yrm006/miniscript?label=&style=flat-square" alt="Last commit" title="Last commit"></span>
+* Repository:  https://github.com/yrm006/miniscript.git <span class="shields"><img src="https://img.shields.io/github/stars/yrm006/miniscript?label=&style=flat-square&c=8" alt="Stars" title="Stars"><img src="https://img.shields.io/github/last-commit/yrm006/miniscript?label=&style=flat-square&c=8" alt="Last commit" title="Last commit"></span>
 * LOC:         2006 (`cloc *.c *.h`)
 * Language:    C
 * License:     no
@@ -20,3 +20,6 @@ Primitive unfinished interpreter.
 </ul></details>
 
 💥 **46 crashes during testing**
+## Test
+
+<img src="http://159.69.36.198/img.png">
